@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+*.part
+.DS_Store
+# GitHub rejects files >100 MB: the raw object tree ships gzipped; the .nwd model ships as a release asset
+data/3d/Valhall_PH/nodes-json.json
+data/publicdatacdm/files/*_Valhall_VPH_colored.nwd
+# byte-identical copies of data/3d/Valhall_cdm_8505728997434361
+data/3d/Valhall_cdm_3361690366180004/
+data/3d/Valhall_cdm_8401684944741300/

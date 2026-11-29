@@ -1,0 +1,14 @@
+[0.5m] 58/808 series, 3665361 rows, skipped 13, failed 0
+[1.0m] 126/808 series, 7578197 rows, skipped 21, failed 0
+[1.5m] 187/808 series, 11515353 rows, skipped 35, failed 0
+[2.0m] 250/808 series, 15439286 rows, skipped 45, failed 0
+[2.5m] 307/808 series, 19339691 rows, skipped 55, failed 0
+[3.0m] 381/808 series, 23289068 rows, skipped 69, failed 0
+[3.5m] 442/808 series, 27395567 rows, skipped 83, failed 0
+[4.0m] 516/808 series, 31660057 rows, skipped 96, failed 0
+[4.5m] 588/808 series, 35875586 rows, skipped 111, failed 0
+[5.0m] 663/808 series, 40049466 rows, skipped 127, failed 0
+[5.5m] 738/808 series, 43968922 rows, skipped 151, failed 0
+[6.0m] 806/808 series, 48016244 rows, skipped 162, failed 0
+DONE 808/808 series, 48047858 rows, skipped 162, failed 0, 6.0 min
+

@@ -1,0 +1,23 @@
+{
+ "Valhall_PH": {
+  "preview-glb": "0.4 MB",
+  "nodes-json": "867.0 MB",
+  "gltf-directory": "831/835 sectors, 378.3 MB new, 4 failed"
+ },
+ "Valhall_PH_colored": {
+  "node-property-metadata-json": "0.1 MB",
+  "gltf-directory": "819/819 sectors, 369.0 MB new, 0 failed"
+ },
+ "Valhall_cdm_8505728997434361": {
+  "node-property-metadata-json": "0.1 MB",
+  "gltf-directory": "819/819 sectors, 422.9 MB new, 0 failed"
+ },
+ "Valhall_cdm_8401684944741300": {
+  "node-property-metadata-json": "0.1 MB",
+  "gltf-directory": "819/819 sectors, 422.9 MB new, 0 failed"
+ },
+ "Valhall_cdm_3361690366180004": {
+  "node-property-metadata-json": "0.1 MB",
+  "gltf-directory": "819/819 sectors, 422.9 MB new, 0 failed"
+ }
+}

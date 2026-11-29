@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valhall 3D — local Reveal viewer</title>
+  <style>
+    html, body { margin: 0; height: 100%; font: 13px system-ui, sans-serif; background: #1d1f23; color: #e6e6e6; }
+    #viewer { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+    #bar { position: absolute; top: 10px; left: 10px; z-index: 10; display: flex; gap: 8px; align-items: center;
+           background: rgba(20,22,26,.85); padding: 8px 10px; border-radius: 8px; }
+    select, button { font: inherit; background: #2b2e34; color: inherit; border: 1px solid #444; border-radius: 5px; padding: 4px 8px; }
+    #info { position: absolute; bottom: 10px; left: 10px; z-index: 10; background: rgba(20,22,26,.85);
+            padding: 8px 10px; border-radius: 8px; max-width: 520px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="bar">
+    <label>Model
+      <select id="model">
+        <option value="models/Valhall_PH/gltf">Valhall PH</option>
+        <option value="models/Valhall_PH_colored/gltf">Valhall PH (colored)</option>
+        <option value="models/Valhall_cdm_8505728997434361/gltf">Valhall (CDM project)</option>
+      </select>
+    </label>
+    <button id="fit">Fit view</button>
+  </div>
+  <div id="viewer"></div>
+  <div id="info">Loading…</div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+{
+ "recall_exact": 0.743,
+ "recall_ignoring_suffix": 0.838,
+ "totals": {
+  "labels": 475,
+  "exact": 353,
+  "suffix_ok": 398,
+  "detections": 682,
+  "in_register": 407,
+  "new_vs_cognite": 288,
+  "drawing_only": 235,
+  "variant_in_register": 40
+ },
+ "per_drawing": [
+  {
+   "drawing": "PH-25578-P-4110006-001.pdf",
+   "labels": 51,
+   "exact": 34,
+   "suffix_ok": 39,
+   "detections": 69,
+   "in_register": 45,
+   "new_vs_cognite": 29,
+   "drawing_only": 21,
+   "variant_in_register": 3
+  },
+  {
+   "drawing": "PH-25578-P-4110010-001.pdf",
+   "labels": 74,
+   "exact": 65,
+   "suffix_ok": 69,
+   "detections": 111,
+   "in_register": 70,
+   "drawing_only": 33,
+   "new_vs_cognite": 40,
+   "variant_in_register": 8
+  },
+  {
+   "drawing": "PH-25578-P-4110119-001.pdf",
+   "labels": 9,
+   "exact": 1,
+   "suffix_ok": 1,
+   "detections": 5,
+   "drawing_only": 3,
+   "new_vs_cognite": 4,
+   "in_register": 2
+  },
+  {
+   "drawing": "PH-ME-P-0003-001.pdf",
+   "labels": 9,
+   "exact": 8,
+   "suffix_ok": 8,
+   "detections": 24,
+   "drawing_only": 16,
+   "new_vs_cognite": 16,
+   "in_register": 8
+  },
+  {
+   "drawing": "PH-ME-P-0004-001.pdf",
+   "labels": 4,
+   "exact": 4,
+   "suffix_ok": 4,
+   "detections": 19,
+   "in_register": 4,
+   "drawing_only": 15,
+   "new_vs_cognite": 15
+  },
+  {
+   "drawing": "PH-ME-P-0151-001.pdf",
+   "labels": 44,
+   "exact": 31,
+   "suffix_ok": 31,
+   "detections": 65,
+   "in_register": 31,
+   "drawing_only": 34,
+   "new_vs_cognite": 34
+  },
+  {
+   "drawing": "PH-ME-P-0152-001.pdf",
+   "labels": 31,
+   "exact": 26,
+   "suffix_ok": 28,
+   "detections": 92,
+   "in_register": 40,
+   "drawing_only": 50,
+   "new_vs_cognite": 64,
+   "variant_in_register": 2
+  },
+  {
+   "drawing": "PH-ME-P-0153-001.pdf",
+   "labels": 56,
+   "exact": 39,
+   "suffix_ok": 46,
+   "detections": 68,
+   "drawing_only": 15,
+   "new_vs_cognite": 21,
+   "in_register": 48,
+   "variant_in_register": 5
+  },
+  {
+   "drawing": "PH-ME-P-0156-001.pdf",
+   "labels": 107,
+   "exact": 70,
+   "suffix_ok": 94,
+   "detections": 97,
+   "drawing_only": 5,
+   "new_vs_cognite": 10,
+   "in_register": 76,
+   "variant_in_register": 16
+  },
+  {
+   "drawing": "PH-ME-P-0156-002.pdf",
+   "labels": 46,
+   "exact": 42,
+   "suffix_ok": 45,
+   "detections": 58,
+   "in_register": 44,
+   "drawing_only": 8,
+   "new_vs_cognite": 14,
+   "variant_in_register": 6
+  },
+  {
+   "drawing": "PH-ME-P-0160-001.pdf",
+   "labels": 44,
+   "exact": 33,
+   "suffix_ok": 33,
+   "detections": 74,
+   "in_register": 39,
+   "drawing_only": 35,
+   "new_vs_cognite": 41
+  }
+ ]
+}
